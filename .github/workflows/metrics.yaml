@@ -103,7 +103,7 @@ jobs:
       # ISSUE METRICS
       # -------------------------------------------------------
       - name: Report on GitHub issues
-        uses: github/issue-metrics@v3
+        uses: github/issue-metrics@v5
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SEARCH_QUERY: 'mchittineni/${{ github.event.repository.name }} is:issue created:${{ env.last_month }} -reason:"not planned"'
@@ -120,7 +120,7 @@ jobs:
       # CONTRIBUTORS
       # -------------------------------------------------------
       - name: Run contributor action
-        uses: github/contributors@v1
+        uses: github/contributors@v2
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           START_DATE: ${{ env.START_DATE }}
